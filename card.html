@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For My Boyfie 💖</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            font-family: 'Poppins', sans-serif;
+            text-align: center;
+        }
+
+        .box {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            max-width: 360px;
+        }
+
+        h1 {
+            color: #ff4d6d;
+        }
+
+        p {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 18px;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: 0.3s;
+            background: #ff4d6d;
+            color: white;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+        }
+
+        .hearts {
+            font-size: 32px;
+            animation: float 2s infinite alternate;
+        }
+
+        img {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 30px;
+            margin: 30px 0;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        @keyframes float {
+            from { transform: translateY(0); }
+            to { transform: translateY(-10px); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- PAGE 1 -->
+    <div class="box" id="page1">
+        <div class="hearts">🚪💌</div>
+        <h1>Knock Knock 😌</h1>
+        <p>A message from your girlfriend 💕</p>
+        <button onclick="goToPage2()">Open 💖</button>
+    </div>
+
+    <script>
+        function goToPage2() {
+            document.body.innerHTML = `
+                <div class="box">
+                    <div class="hearts">👀💖</div>
+                    <p><strong>Just confirming…</strong></p>
+                    <p>is this the person you love? 😌</p>
+
+                    <img src="vday.jpg" alt="Your GF">
+
+                    <button onclick="goToPage3()">HELL YES 😍</button>
+                    <button id="no" style="margin-left:10px; background:#ccc; color:black;"
+                        onmouseover="moveNo()">NO 🙃</button>
+                </div>
+            `;
+        }
+
+        function goToPage3() {
+    document.body.innerHTML = `
+        <div class="box">
+            <div class="hearts">💖💘💖</div>
+            <h1>Hi Boyfie💕</h1>
+            <p>made this lil something for you... 🌹</p>
+
+            <button onclick="yesClicked()">
+                Take me to next page 💌
+            </button>
+        </div>
+    `;
+}
+
+        function yesClicked() {
+            document.body.innerHTML = `
+                <div style="
+                    height:100vh;
+                    display:flex;
+                    align-items:center;
+                    justify-content:center;
+                    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+                    color:white;
+                    font-family:Poppins;
+                    text-align:center;">
+                    <div>
+                        
+                        <p style="font-size:22px;">
+                           First of all Happie Valentie's day!!
+                           See ik i could be super annoying sometimes.Ik i complaint a lot , but bitch I love you. I love you more than anything is this world(not more than ice cream tho)hehe..
+                           As I promised I'll try to be super chill gf,istg.depends on you actually, koi ladki agal bagal hogi nai toh mai chill hi rahungi.so what i want to say is<br><br>
+                            I LOVE YOUUUUUUUU💕
+                        </p>
+                        
+                    </div>
+                </div>
+            `;
+        }
+
+        function moveNo() {
+            const noBtn = document.getElementById("no");
+            const x = Math.random() * 200 - 100;
+            const y = Math.random() * 200 - 100;
+            noBtn.style.transform = `translate(${x}px, ${y}px)`;
+        }
+    </script>
+
+</body>
+</html>
