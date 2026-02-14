@@ -67,6 +67,20 @@
             from { transform: translateY(0); }
             to { transform: translateY(-10px); }
         }
+        .btn-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+#no {
+    background: #ccc;
+    color: black;
+    position: relative;
+}
+
     </style>
 </head>
 <body>
@@ -78,6 +92,7 @@
         <p>A message from your girlfriend 💕</p>
         <button onclick="goToPage2()">Open 💖</button>
     </div>
+    
 
     <script>
         function goToPage2() {
@@ -89,9 +104,10 @@
 
                     <img src="vday.jpg" alt="Your GF">
 
-                    <button onclick="goToPage3()">HELL YES 😍</button>
-                    <button id="no" style="margin-left:10px; background:#ccc; color:black;"
-                        onmouseover="moveNo()">NO 🙃</button>
+                    <div class="btn-row">
+    <button onclick="goToPage3()">HELL YES 😍</button>
+    <button id="no" onmouseover="moveNo()">NO 😳</button>
+</div>
                 </div>
             `;
         }
@@ -145,3 +161,4 @@
 
 </body>
 </html>
+
